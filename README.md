@@ -19,3 +19,7 @@ Use **Advanced** to adjust how much damage enemies deal to your party, how much 
 Requires 64-bit Windows, Windows PowerShell, Steam, and Steam demo build **24373781**. Changes apply for the current game session. Close the demo and relaunch it from Steam to return to the original balance.
 
 This is an unofficial fan mod. Thanks to [DrummerIX](https://fearlessrevolution.com/viewtopic.php?f=4&t=41644&p=473430#p473430) for the cheat table that helped identify the battle routine.
+
+## License
+
+The original Draconian Quest Mode source and build files in this repository are licensed under the [MIT License](LICENSE). Game content and other third-party material remain subject to their own terms.
