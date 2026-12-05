@@ -1,10 +1,16 @@
 # Draconian Quest Mode
 
-A Windows difficulty mod for the Steam demo of **Dragon Quest Monsters: The Withered World**.
+A Windows difficulty mod for the Steam release and demo of **Dragon Quest Monsters: The Withered World**.
 
-## Download and run
+## Full Steam game
 
-1. Download `Withered-World-Draconian-Quest.zip` from [Releases](https://github.com/davidptrssvea/withered-world-draconian-quest/releases).
+[Download v1.3.0](https://github.com/davidptrssvea/withered-world-draconian-quest/releases/tag/v1.3.0). In an offline solo battle, adjust the sliders and click **Apply Rules** at the battle command menu.
+
+[v1.3.0 source code and build instructions](source/v1.3.0/BUILD.md) are available in this repository.
+
+## Steam demo
+
+1. Download `Withered-World-Draconian-Quest.zip` from the [v1.1.0 demo release](https://github.com/davidptrssvea/withered-world-draconian-quest/releases/tag/v1.1.0).
 2. Extract the ZIP and open `Withered-World-Draconian-Quest.exe`.
 3. Pick your rules and click **Launch Demo**. If the demo is already running, click **Apply Rules**.
 
